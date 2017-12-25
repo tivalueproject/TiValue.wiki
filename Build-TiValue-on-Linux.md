@@ -1,0 +1,35 @@
+### Prepare build environment
+
+1. Ubuntu 14.04 64-bit or Ubuntu 16.04 64-bit
+
+2. Install g++ and qmake using the following command:
+
+    _sudo apt-get install g++ qt4-qmake_
+ 
+3. Install below libraries using the following command:
+
+    _sudo apt-get install libboost-all-dev libssl-dev libminiupnpc-dev_
+
+4. Download dependent libraries:
+
+   For Ubuntu 14.04, [lib_ubuntu1404.zip](http://t.top/libs/lib_ubuntu1404.zip)
+
+   For Ubuntu 16.04, [lib_ubuntu1604.zip](http://t.top/libs/lib_ubuntu1604.zip)
+
+5. Go to the source code directory TiValue, and create the directory _lib_: 
+
+   _mkdir lib_
+
+6. Extract all *.a files in the lib_ubuntu1404.zip/lib_ubuntu1604.zip into the directory _lib_
+
+### Build source code
+
+ Using the following commands:
+
+   _qmake_
+
+   Then a file Makefile will have been generated in the current directory.
+
+   _make_
+
+   Once the build has completed successfully, a usable installation tiValue will have been produced in the current directory. 
