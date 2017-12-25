@@ -1,0 +1,5 @@
+The key feature of Ti-Blockchain is encrypted distributed storage with smart contracts based on the graphene technology. Smart contracts can control the level of encryption of stored files and protect the privacy of users in business applications. Distributed storage is called an eternal hard disk, which uses free hard disk space while achieving the purpose of safe storage through reasonable design.
+The development of Ti-Blockchain will continue revolving encrypted distributed storage. Meanwhile, more commercial projects will land. It will mainly be applied in the electronic medical records system of Chinese hospitals, the electronic degree certificate system of China’s Ministry of Education, electronic contract system, and different levels of encrypted communication systems.
+
+钛链的主要特色是基于石墨烯技术开发的拥有智能合约的加密分布式存储。智能合约可以控制存储文件的加密等级，在商业应用中可以很好的保护用户的隐私。分布式存储称为永不消逝的硬盘，在有效利用闲散硬盘空间的同时，通过合理冗余的设计，达到安全存储的目的。
+钛链的开发将围绕加密分布式存储继续进行，同时将落地更多的商业项目。主要从中国医院的电子病历系统、中国教育部的电子学历系统、电子合同系统、不同等级的加密通讯系统进行应用。
