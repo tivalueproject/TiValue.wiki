@@ -27,10 +27,10 @@
 
 `Note: If the application and wallet are in the same LAN, internal network IP is recommended.`
 
-6. Execute:  in the directory that contains tvValue.
+6. Execute the following command in the directory that contains tiValue.
 
 `nohup ./tiValue --data-dir=/home/tvdb --daemon &`
 
-7. Now the wallet has been started, firstly we should create a formal wallet inside the wallet: create wallet name & password.
+7. Now the wallet has been started, firstly we should create a formal wallet inside the wallet: create wallet name & password. The rpc api interface is `wallet_create`
 
 Note: The wallet name will be used later when connecting the wallet.
