@@ -26,7 +26,7 @@
 
    `mkdir lib`
 
-6. Download the libraries for CentOS platform [lib_centos.tar](http://t.top/file/lib_centos.tar) and extract all *.a files into the directory _lib_
+6. Download the libraries for CentOS platform [lib_centos.zip](http://t.top/file/lib_centos.zip) and extract all *.a files into the directory _lib_
 
 ### Build source code
 
