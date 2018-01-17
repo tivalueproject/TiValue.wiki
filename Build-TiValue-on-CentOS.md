@@ -18,7 +18,7 @@
 
    `cd boost_1_57_0/`
 
-   `./bootstrap.sh --prefix=/root/boost`
+   `./bootstrap.sh `
 
    `./b2 install`
 
