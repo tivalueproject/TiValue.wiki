@@ -12,9 +12,9 @@
 
 4. Download dependent libraries:
 
-   For Ubuntu 14.04, [lib_ubuntu1404.zip](http://t.top/libs/lib_ubuntu1404.zip)
+   For Ubuntu 14.04, [lib_ubuntu1404.zip](http://t.top/file/lib_ubuntu1404.zip)
 
-   For Ubuntu 16.04, [lib_ubuntu1604.zip](http://t.top/libs/lib_ubuntu1604.zip)
+   For Ubuntu 16.04, [lib_ubuntu1604.zip](http://t.top/file/lib_ubuntu1604.zip)
 
 5. Go to the source code directory TiValue, and create the directory _lib_: 
 
