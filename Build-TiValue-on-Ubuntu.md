@@ -26,7 +26,7 @@
 
  Using the following commands:
 
-   _qmake_
+   _qmake tichain.pro_
 
    Then a file Makefile will have been generated in the current directory.
 
