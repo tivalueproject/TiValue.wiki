@@ -15,9 +15,11 @@ Environment: Linux Ubuntu 16.04 x64
 3. Execute the curl command:
 
 **Ubuntu:**
+
    _curl -H "Content-Type:application/json" -H "Authorization: 000000YWRtaW46MTIzNDU2" -X POST -d '{"jsonrpc": "2.0", "id":1, "method": "info", "params": [] }' http://127.0.0.1:8080/rpc_
 
 **windows powershell：**
-   _curl -H "Content-Type:application/json" -H "Authorization: 000000YWRtaW46MTIzNDU2" -X POST -d '{\"jsonrpc\": \"2.0\", \"id\":1, \"method\": \"info\", \"params\": [] }' http://127.0.0.1:8080/rpc_
+
+   _curl -H "Content-Type:application/json" -H "Authorization: 000000YWRtaW46MTIzNDU2" -X POST -d '{\\"jsonrpc\\": \\"2.0\\", \\"id\\":1, \\"method\\": \\"info\\", \\"params\\": [] }' http://127.0.0.1:8080/rpc_
 
    Output: {"id":1,"result":{"blockchain_head_block_num":77874,...}}
