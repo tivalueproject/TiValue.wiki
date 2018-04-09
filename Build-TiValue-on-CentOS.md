@@ -20,7 +20,7 @@
 
    `./bootstrap.sh `
 
-   `./b2 install`
+   `sudo ./b2 install`
 
 5. Go to the source code directory TiValue, and create the directory _lib_: 
 
