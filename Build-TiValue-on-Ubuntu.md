@@ -55,3 +55,19 @@
    _make_
 
    Once the build has completed successfully, a usable installation tiValue will have been produced in the current directory. 
+
+### FAQ
+
+Q: **qmake: could not find a Qt installation of ''**
+
+A: You could check path to _qmake_ using `which qmake`
+
+   Search where is _qmake-qt4_ using `which qmake-qt4`
+
+   For example qmake-qt4 is in this path:  _/usr/bin/qmake-qt4_
+   
+   Create symbolic link:
+
+   `sudo cd /usr/local/sbin/`
+   `sudo ln -s /usr/bin/qmake-qt4 .`
+   `sudo mv qmake-qt4 qmake`
