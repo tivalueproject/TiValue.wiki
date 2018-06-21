@@ -40,9 +40,9 @@
 
 6. Extract all *.a files in the lib_ubuntu1404.zip/lib_ubuntu1604.zip into the directory _lib_
 
-  `sudo unzip lib_ubuntu1404.zip -d ./lib` or 
+    `sudo unzip lib_ubuntu1404.zip -d ./lib` or 
 
-  `sudo unzip lib_ubuntu1604.zip -d ./lib`
+    `sudo unzip lib_ubuntu1604.zip -d ./lib`
 
 ### Build source code
 
