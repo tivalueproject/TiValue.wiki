@@ -48,11 +48,11 @@
 
  Using the following commands:
 
-   _qmake tichain.pro_
+   `sudo qmake tichain.pro`
 
    Then a file Makefile will have been generated in the current directory.
 
-   _make_
+   `sudo make`
 
    Once the build has completed successfully, a usable installation tiValue will have been produced in the current directory. 
 
