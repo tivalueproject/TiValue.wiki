@@ -12,7 +12,7 @@
 
 4. Download dependent libraries, executing the following command:
 
-   For Ubuntu 14.04, `sudo wget http://t.top/file/lib_ubuntu1604.zip`
+   For Ubuntu 14.04, `sudo wget http://t.top/file/lib_ubuntu1404.zip`
    
    For Ubuntu 16.04, `sudo wget http://t.top/file/lib_ubuntu1604.zip`
 
