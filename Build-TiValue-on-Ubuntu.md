@@ -14,13 +14,13 @@
 
  Using the following commands:
 
-    `sudo wget https://github.com/tivalueproject/TiValue/archive/master.zip`
+    sudo wget https://github.com/tivalueproject/TiValue/archive/master.zip
 
-    `sudo apt-get install unzip`
+    sudo apt-get install unzip
 
-    `sudo unzip master.zip`
+    sudo unzip master.zip
 
-    `sudo mv TiValue-master TiValue`
+    sudo mv TiValue-master TiValue
 
 4. Go to the source code directory _TiValue_, and create the directory _lib_: 
 
