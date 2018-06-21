@@ -10,18 +10,6 @@
 
     `sudo apt-get install libboost-all-dev libssl-dev libminiupnpc-dev`
 
-4. Download dependent libraries, executing the following command:
-
-   For Ubuntu 14.04, `sudo wget http://t.top/file/lib_ubuntu1404.zip`
-   
-   For Ubuntu 16.04, `sudo wget http://t.top/file/lib_ubuntu1604.zip`
-
-   or using the zip package: 
-   
-   [lib_ubuntu1404.zip](http://t.top/file/lib_ubuntu1404.zip)
-
-   [lib_ubuntu1604.zip](http://t.top/file/lib_ubuntu1604.zip)
-
 ### Download source code
 
  Using the following commands:
@@ -34,9 +22,21 @@
 
   `sudo mv TiValue-master TiValue`
 
-5. Go to the source code directory _TiValue_, and create the directory _lib_: 
+4. Go to the source code directory _TiValue_, and create the directory _lib_: 
 
    `sudo mkdir lib`
+
+5. Download dependent libraries, executing the following command:
+
+   For Ubuntu 14.04, `sudo wget http://t.top/file/lib_ubuntu1404.zip`
+   
+   For Ubuntu 16.04, `sudo wget http://t.top/file/lib_ubuntu1604.zip`
+
+   or using the zip package: 
+   
+   [lib_ubuntu1404.zip](http://t.top/file/lib_ubuntu1404.zip)
+
+   [lib_ubuntu1604.zip](http://t.top/file/lib_ubuntu1604.zip)
 
 6. Extract all *.a files in the lib_ubuntu1404.zip/lib_ubuntu1604.zip into the directory _lib_
 
