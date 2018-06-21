@@ -58,9 +58,9 @@
 
 ### FAQ
 
-**Q: **qmake: could not find a Qt installation of ''
+**Q**:  qmake: could not find a Qt installation of ''
 
-**A: **You could check path to _qmake_ using `which qmake`
+**A**:  You could check path to _qmake_ using `which qmake`
 
    Search where is _qmake-qt4_ using `which qmake-qt4`
 
