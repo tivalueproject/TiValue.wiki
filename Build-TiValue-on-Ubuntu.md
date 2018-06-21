@@ -76,6 +76,7 @@
 
 **Q**:  make: command not found
 
-**A**:  Install make using command:
+**A**:  Install make using command
 
-    `sudo apt-get install make`
+   `sudo apt-get install make`
+
