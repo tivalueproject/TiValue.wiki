@@ -4,11 +4,11 @@
 
 2. Install g++ and qmake using the following command:
 
-    _sudo apt-get install g++ qt4-qmake_
+    `sudo apt-get install g++ qt4-qmake`
  
 3. Install below libraries using the following command:
 
-    _sudo apt-get install libboost-all-dev libssl-dev libminiupnpc-dev_
+    `sudo apt-get install libboost-all-dev libssl-dev libminiupnpc-dev`
 
 4. Download dependent libraries, executing the following command:
 
@@ -36,9 +36,13 @@
 
 5. Go to the source code directory _TiValue_, and create the directory _lib_: 
 
-   _mkdir lib_
+   `sudo mkdir lib`
 
 6. Extract all *.a files in the lib_ubuntu1404.zip/lib_ubuntu1604.zip into the directory _lib_
+
+  `sudo unzip lib_ubuntu1404.zip -d ./lib` or 
+
+  `sudo unzip lib_ubuntu1604.zip -d ./lib`
 
 ### Build source code
 
