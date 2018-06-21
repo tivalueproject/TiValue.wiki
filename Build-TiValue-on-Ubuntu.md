@@ -28,6 +28,18 @@
 
 6. Extract all *.a files in the lib_ubuntu1404.zip/lib_ubuntu1604.zip into the directory _lib_
 
+### Download source code
+
+ Using the following commands:
+
+  `sudo wget https://github.com/tivalueproject/TiValue/archive/master.zip`
+
+  `sudo apt-get install unzip`
+
+  `sudo unzip master.zip`
+
+  `sudo mv TiValue-master TiValue`
+
 ### Build source code
 
  Using the following commands:
