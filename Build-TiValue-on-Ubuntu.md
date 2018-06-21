@@ -73,3 +73,9 @@
    `sudo ln -s /usr/bin/qmake-qt4 .`
 
    `sudo mv qmake-qt4 qmake`
+
+**Q**:  make: command not found
+
+**A**:  Install make using command:
+
+    `sudo apt-get install make`
