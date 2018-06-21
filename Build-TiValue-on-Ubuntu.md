@@ -22,12 +22,6 @@
 
    [lib_ubuntu1604.zip](http://t.top/file/lib_ubuntu1604.zip)
 
-5. Go to the source code directory TiValue, and create the directory _lib_: 
-
-   _mkdir lib_
-
-6. Extract all *.a files in the lib_ubuntu1404.zip/lib_ubuntu1604.zip into the directory _lib_
-
 ### Download source code
 
  Using the following commands:
@@ -39,6 +33,12 @@
   `sudo unzip master.zip`
 
   `sudo mv TiValue-master TiValue`
+
+5. Go to the source code directory _TiValue_, and create the directory _lib_: 
+
+   _mkdir lib_
+
+6. Extract all *.a files in the lib_ubuntu1404.zip/lib_ubuntu1604.zip into the directory _lib_
 
 ### Build source code
 
