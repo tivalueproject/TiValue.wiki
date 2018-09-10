@@ -1,4 +1,4 @@
-[wallet_open](https://github.com/tivalueproject/TiValue/wiki/Developer-API#wallet_open)
+[wallet_open](Developer-API#wallet_open)
 
 
 dfdfdfdfdfdfdfdfdf
