@@ -7,8 +7,7 @@
 | Console  |   wallet_open wallet_name                                                   |
 | RPC      |   {"jsonrpc":"2.0","id":2,"method":"wallet_open","params":["wallet_name"]}  |
 # Example
-testsy (locked) >>> wallet_open testsy
-OK
+![](testsy (locked) >>> wallet_open testsy OK)
 
 # wallet_close
 |  Client  |   Method invocation                                                         |
