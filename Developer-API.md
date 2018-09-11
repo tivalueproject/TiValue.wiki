@@ -7,6 +7,12 @@
 * [wallet_transfer_to_address](Developer-API#wallet_transfer_to_address)
 * [wallet_get_account_public_address](Developer-API#wallet_get_account_public_address)
 * [wallet_account_balance](Developer-API#wallet_account_balance)
+* [wallet_account_transaction_history](Developer-API#wallet_account_transaction_history)
+* [wallet_get_transaction](Developer-API#wallet_get_transaction)
+* [blockchain_get_block_transactions](Developer-API#blockchain_get_block_transactions)
+* [blockchain_get_block_count](Developer-API#blockchain_get_block_count)
+* [blockchain_get_balance](Developer-API#blockchain_get_balance)
+
 
 
 # wallet_open
@@ -169,3 +175,163 @@
     ACCOUNT                                                           BALANCE
     ============================================================
     zhj                                                               973.40728 TV
+
+# wallet_account_transaction_history
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   wallet_account_transaction_history account_name asset_symbol limit start_block_num end_block_num |
+| RPC      |   {"jsonrpc":"2.0","id":11,"method":"wallet_account_transaction_history","params":["account_name","asset_symbol","limit","start_block_num","end_block_num"]}                   |
+# Example
+    >>> wallet_account_transaction_history zhj TV 2
+    TIMESTAMP|           FROM|                                                                    TO|                                                                      
+    AMOUNT|                  FEE|                 MEMO
+    2018-09-11T08:52:19  |total                                                                    |zhj                                                                      
+    |10.00000 TV              |0.00000 TV           |To: TVMmt18T...
+    2018-09-11T08:52:58  |total                                                                    |zhj                                                                      
+    |10.00000 TV              |0.00000 TV           |To: TVMmt18T...
+
+# wallet_get_transaction
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   wallet_get_transaction transaction_id_prefix                                                  |
+| RPC      |   {"jsonrpc":"2.0","id":26,"method":"wallet_get_transaction","params":["transaction_id_prefix"]}   |
+# Example
+    >>> wallet_get_transaction
+    transaction_id: a61a11601ddf3bab1a8888b790d4a4784fd69570
+    TIMESTAMP           BLOCK     FROM                                                                    TO                                                                      
+    AMOUNT                  MEMO                                        FEE                 ID
+    =======================================================================================================
+    2018-09-11T09:25:40 PENDING   total                                                                   zhj                                                                     
+    10.00000 TV             To: TVMmt18T...0.10000 TV          a61a1160
+
+# blockchain_get_block_transactions
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   blockchain_get_block_transactions block                                                       |
+| RPC      |   {"jsonrpc":"2.0","id":2,"method":"blockchain_get_block_transactions","params":["block"]}      |
+# Example
+    >>> blockchain_get_block_transactions 4576
+    [[
+    "a61a11601ddf3bab1a8888b790d4a4784fd69570",{
+      "trx": {
+        "expiration": "2018-09-11T10:25:40",
+        "sub_account": "",
+        "sub_inport_asset": {
+          "amount": 0,
+          "asset_id": 0
+        },
+        "operations": [{
+            "type": "withdraw_op_type",
+            "data": {
+              "balance_id": "TV4FK62R56hvjEzpHbz9NHLykufiyfMSRjJ",
+              "amount": 1010000,
+              "claim_input_data": ""
+            }
+          },{
+            "type": "deposit_op_type",
+            "data": {
+              "amount": 1000000,
+              "condition": {
+                "asset_id": 0,
+                "slate_id": 0,
+                "type": "withdraw_signature_type",
+                "balance_type": "withdraw_common_type",
+                "data": {
+                  "owner": "TVMmt18TszmdjTvoj2zWddjeb61U1VR2ZnE"
+                }
+              }
+            }
+          }
+        ],
+        "result_trx_type": "origin_transaction",
+        "result_trx_id": "0000000000000000000000000000000000000000",
+        "signatures": [
+          "20591e413acd067475f8810f7ddd8b031d5b5c4532cc23a37b5ef168585a4f07e868bbbc8cb3da199768dc550736b00506be6291eff3f27d17bf7673ece043e183"
+        ]
+      },
+      "signed_keys": [],
+      "deposits": [[
+          0,
+          1000000
+        ]
+      ],
+      "withdraws": [[
+          0,
+          1010000
+        ]
+      ],
+      "yield": [],
+      "deltas": [[
+          0,[[
+              0,
+              -1010000
+            ]
+          ]
+        ],[
+          1,[[
+              0,
+              1000000
+            ]
+          ]
+        ]
+      ],
+      "required_fees": {
+        "amount": 0,
+        "asset_id": 0
+      },
+      "alt_fees_paid": {
+        "amount": 0,
+        "asset_id": 0
+      },
+      "balance": [[
+          0,
+          10000
+        ]
+      ],
+      "delegate_vote_deltas": [],
+      "imessage_length": 0,
+      "skipexec": false,
+      "chain_location": {
+        "block_num": 4576,
+        "trx_num": 0
+       }
+      }
+     ]
+    ]
+
+# blockchain_get_block_count
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   blockchain_get_block_count                                                                    |
+| RPC      |   {"jsonrpc":"2.0","id":2,"method":"blockchain_get_block_count","params":[]}                    |
+# Example
+    >>>  blockchain_get_block_count
+    4620
+
+# blockchain_get_balance
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   blockchain_get_balance  balance_id                                                                  |
+| RPC      |   {"jsonrpc":"2.0","id":2,"method":"blockchain_get_balance","params":["balance_id"]}                    |
+# Example
+     >>> blockchain_get_balance
+     balance_id: TV4FK62R56hvjEzpHbz9NHLykufiyfMSRjJ
+     {
+        "condition": {
+        "asset_id": 0,
+        "slate_id": 0,
+        "type": "withdraw_signature_type",
+        "balance_type": "withdraw_common_type",
+        "data": {
+            "owner": "TVGdRwwihh8SrH3YAwY6QbbrWZd87ncw5g"
+        }
+      },
+     "balance": "20999796968000",
+     "snapshot_info": {
+       "original_address": "TVGdRwwihh8SrH3YAwY6QbbrWZd87ncw5g",
+       "original_balance": "21000000000000"
+     },
+     "deposit_date": "1970-01-01T00:00:00",
+     "last_update": "2018-09-11T09:25:40",
+     "meta_data": null
+    }
