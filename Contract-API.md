@@ -5,7 +5,6 @@
 * [call_contract_offline](Contract-API#call_contract_offline)
 
 ## Token Contract API
-* [state](Contract-API#state)
 * [tokenInfo](Contract-API#tokenInfo)
 * [balanceOf](Contract-API#tokenInfo)
 * [transfer](Contract-API#transfer)
@@ -51,3 +50,43 @@
 ### Example
     >>> call_contract_offline CONDfoTAFbZWTUeeZZ6nkmv7A2J4mxTGoVej lyy tokenInfo "" TV 1
     "{\"admin\":\"TVHPThxFu523wN3Lnc7tmMTwgQddH9QH7j\",\"precision\":100000,\"tokenName\":\"OrganicEcologicalChain\",\"tokenSymbol\":\"OEC\",\"totalSupply\":10000000000000}"
+
+### tokenInfo
+|  Client  |   Method                                                                                        |
+|--------  |   -------                                                                                       |
+| Console  |   call_contract_offline "contract address" "account" tokenInfo "" TV 1                                                |
+| RPC      |   {"jsonrpc":"2.0","id":1,"method":"call_contract_offline","params":["contract address" "account" tokenInfo "" TV 1]}   |
+
+### Example
+    >>> call_contract_offline CONDfoTAFbZWTUeeZZ6nkmv7A2J4mxTGoVej lyy tokenInfo "" TV 1
+    "{\"admin\":\"TVHPThxFu523wN3Lnc7tmMTwgQddH9QH7j\",\"precision\":100000,\"tokenName\":\"OrganicEcologicalChain\",\"tokenSymbol\":\"OEC\",\"totalSupply\":10000000000000}"
+
+### balanceOf
+|  Client  |   Method                                                                                        |
+|--------  |   -------                                                                                       |
+| Console  |   call_contract_offline "contract address" "account" balanceOf "account address" TV 1                                               |
+| RPC      |   {"jsonrpc":"2.0","id":1,"method":"call_contract_offline","params":["contract address" "account" balanceOf "account address" TV 1]}   |
+
+### Example
+    >>> call_contract_offline CONDfoTAFbZWTUeeZZ6nkmv7A2J4mxTGoVej lyy balanceOf TVHPThxFu523wN3Lnc7tmMTwgQddH9QH7j TV 1
+amount: 	10000000000000 "10000000000000"
+
+### transfer
+|  Client  |   Method                                                                                        |
+|--------  |   -------                                                                                       |
+| Console  |   call_contract "contract address" "account" transfer "to_address,amount[,note]" TV 1                                               |
+| RPC      |   {"jsonrpc":"2.0","id":1,"method":"call_contract","params":["contract address" "account" transfer "to_address,amount[,note]" TV 1]}   |
+
+### Example
+    >>> call_contract CONDfoTAFbZWTUeeZZ6nkmv7A2J4mxTGoVej lyy transfer TVHPThxFu523wN3Lnc7tmMTwgQddH9QH7j,100000,test TV 1
+    {"index": 0, "entry_id": "86a6e47212964d5681e691a2edb8d28d1bc9da7d",...  "extra_addresses": []}
+
+### users
+|  Client  |   Method                                                                                        |
+|--------  |   -------                                                                                       |
+| Console  |   call_contract_offline "contract address" "account" users "user_number,offset" TV 1                                               |
+| RPC      |   {"jsonrpc":"2.0","id":1,"method":"call_ccall_contract_offlinentract","params":["contract address" "account" users "user_number,offset" TV 1]}   |
+
+### Example
+    >>> call_contract_offline CONDfoTAFbZWTUeeZZ6nkmv7A2J4mxTGoVej lyy users "1,2" TV 1
+    "{"TVHPThxFu523wN3Lnc7tmMTwgQddH9QH7j\"}"
