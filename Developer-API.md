@@ -6,6 +6,7 @@
 * [wallet_account_create](Developer-API#wallet_account_create)
 * [wallet_transfer_to_address](Developer-API#wallet_transfer_to_address)
 * [wallet_get_account_public_address](Developer-API#wallet_get_account_public_address)
+* [wallet_account_balance](Developer-API#wallet_account_balance)
 
 
 # wallet_open
@@ -157,3 +158,14 @@
 # Example
     >>> wallet_get_account_public_address zhj
     "TVMmt18TszmdjTvoj2zWddjeb61U1VR2ZnE"
+
+# wallet_account_balance
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   wallet_account_balance  account                                                               |
+| RPC      |   {"jsonrpc":"2.0","id":49,"method":"wallet_account_balance","params":[account]}                |
+# Example
+    >>> wallet_account_balance zhj
+    ACCOUNT                                                           BALANCE
+    ============================================================
+    zhj                                                               973.40728 TV
