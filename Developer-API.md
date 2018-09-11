@@ -3,6 +3,9 @@
 * [wallet_create](Developer-API#wallet_create)
 * [wallet_unlock](Developer-API#wallet_unlock)
 * [wallet_get_info](Developer-API#wallet_get_info)
+* [wallet_account_create](Developer-API#wallet_account_create)
+* [wallet_transfer_to_address](Developer-API#wallet_transfer_to_address)
+* [wallet_get_account_public_address](Developer-API#wallet_get_account_public_address)
 
 
 # wallet_open
@@ -65,3 +68,92 @@
       "scan_progress": "100.00 %",
       "version": 109
     }
+
+# wallet_account_create
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   wallet_account_create  account_name                                                           |
+| RPC      |   {"jsonrpc":"2.0","id":22,"method":"wallet_account_create","params":[account_name]}            |
+# Example
+    >>> wallet_account_create accountname
+    TVGvHiQMF7rzEdeDCamuABdvaTqhJcvuLVD
+
+# wallet_transfer_to_address
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   wallet_transfer_to_address amount_to_transfer asset_symbol from_account_name to_address  memo_message strategy|
+| RPC      |   {"jsonrpc":2.0,"id":1,"method":"wallet_transfer_to_address","params":["amount_to_transfer", "asset_symbol", "from_account_name","to_address","memo_message"，"strategy"]}            |
+# Example
+    >>> wallet_transfer_to_address 10 TV total TVMmt18TszmdjTvoj2zWddjeb61U1VR2ZnE
+    {
+      "index": 0,
+      "entry_id": "f4576192ec2e04fe7674babc95ce8ba93d6ad967",
+      "block_num": 0,
+      "is_virtual": false,
+      "is_confirmed": false,
+      "is_market": false,
+      "trx": {
+      "expiration": "2018-09-11T09:52:58",
+      "sub_account": "",
+      "sub_inport_asset": {
+      "amount": 0,
+      "asset_id": 0
+    },
+    "operations": [{
+        "type": "withdraw_op_type",
+        "data": {
+          "balance_id": "TV4FK62R56hvjEzpHbz9NHLykufiyfMSRjJ",
+          "amount": 1010000,
+          "claim_input_data": ""
+        }
+      },{
+        "type": "deposit_op_type",
+        "data": {
+          "amount": 1000000,
+          "condition": {
+            "asset_id": 0,
+            "slate_id": 0,
+            "type": "withdraw_signature_type",
+            "balance_type": "withdraw_common_type",
+            "data": {
+              "owner": "TVMmt18TszmdjTvoj2zWddjeb61U1VR2ZnE"
+            }
+          }
+        }
+      }
+    ],
+    "result_trx_type": "origin_transaction",
+    "result_trx_id": "0000000000000000000000000000000000000000",
+    "signatures": [
+    "1f4a2cd290b05d73f0abb305b5816350255db8a93e54b0d559de57744ccc7937d03dd4c0266555e75ae
+     71c998bbbfb98c6e9a00b098765c56356ccbefe460d8b61"
+     ]
+    },
+     "ledger_entries": [{
+        "from_account": "TV8Zuhyk3BsAgekQcmvaCdwprsPFnjF8kNwVZuZytqhTz68QUzoc",
+        "to_account": "TV894n49MhGh3HgqEFHEeSc6LAZmVfUfjyfgijUcphTiuGuMbN7F",
+        "amount": {
+          "amount": 1000000,
+          "asset_id": 0
+        },
+        "memo": "To: TVMmt18T..."
+       }
+     ],
+     "fee": {
+       "amount": 10000,
+       "asset_id": 0
+     },
+     "created_time": "2018-09-11T08:52:58",
+     "received_time": "2018-09-11T08:52:58",
+     "extra_addresses": [
+       "TVMmt18TszmdjTvoj2zWddjeb61U1VR2ZnE"
+    ]
+
+# wallet_get_account_public_address
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   wallet_get_account_public_address account                                                     |
+| RPC      |   {"jsonrpc":"2.0","id":43,"method":"wallet_get_account_public_address","params":[account]}     |
+# Example
+    >>> wallet_get_account_public_address zhj
+    "TVMmt18TszmdjTvoj2zWddjeb61U1VR2ZnE"
