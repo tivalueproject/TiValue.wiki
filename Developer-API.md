@@ -4,10 +4,10 @@
 * [wallet_unlock](Developer-API#wallet_unlock)
 * [wallet_get_info](Developer-API#wallet_get_info)
 * [wallet_account_create](Developer-API#wallet_account_create)
-* [wallet_transfer_to_address](Developer-API#wallet_transfer_to_address)
-* [wallet_get_account_public_address](Developer-API#wallet_get_account_public_address)
 * [wallet_account_balance](Developer-API#wallet_account_balance)
 * [wallet_account_transaction_history](Developer-API#wallet_account_transaction_history)
+* [wallet_transfer_to_address](Developer-API#wallet_transfer_to_address)
+* [wallet_get_account_public_address](Developer-API#wallet_get_account_public_address)
 * [wallet_get_transaction](Developer-API#wallet_get_transaction)
 * [blockchain_get_block_transactions](Developer-API#blockchain_get_block_transactions)
 * [blockchain_get_block_count](Developer-API#blockchain_get_block_count)
@@ -84,6 +84,31 @@
 # Example
     >>> wallet_account_create accountname
     TVGvHiQMF7rzEdeDCamuABdvaTqhJcvuLVD
+
+# wallet_account_balance
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   wallet_account_balance  account                                                               |
+| RPC      |   {"jsonrpc":"2.0","id":49,"method":"wallet_account_balance","params":[account]}                |
+# Example
+    >>> wallet_account_balance zhj
+    ACCOUNT                                                           BALANCE
+    ============================================================
+    zhj                                                               973.40728 TV
+
+# wallet_account_transaction_history
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   wallet_account_transaction_history account_name asset_symbol limit start_block_num end_block_num |
+| RPC      |   {"jsonrpc":"2.0","id":11,"method":"wallet_account_transaction_history","params":["account_name","asset_symbol","limit","start_block_num","end_block_num"]}                   |
+# Example
+    >>> wallet_account_transaction_history zhj TV 2
+    TIMESTAMP|           FROM|                                                                    TO|                                                                      
+    AMOUNT|                  FEE|                 MEMO
+    2018-09-11T08:52:19  |total                                                                    |zhj                                                                      
+    |10.00000 TV              |0.00000 TV           |To: TVMmt18T...
+    2018-09-11T08:52:58  |total                                                                    |zhj                                                                      
+    |10.00000 TV              |0.00000 TV           |To: TVMmt18T...
 
 # wallet_transfer_to_address
 |  Client  |   Method invocation                                                                             |
@@ -164,31 +189,6 @@
 # Example
     >>> wallet_get_account_public_address zhj
     "TVMmt18TszmdjTvoj2zWddjeb61U1VR2ZnE"
-
-# wallet_account_balance
-|  Client  |   Method invocation                                                                             |
-|--------  |   -------                                                                                       |
-| Console  |   wallet_account_balance  account                                                               |
-| RPC      |   {"jsonrpc":"2.0","id":49,"method":"wallet_account_balance","params":[account]}                |
-# Example
-    >>> wallet_account_balance zhj
-    ACCOUNT                                                           BALANCE
-    ============================================================
-    zhj                                                               973.40728 TV
-
-# wallet_account_transaction_history
-|  Client  |   Method invocation                                                                             |
-|--------  |   -------                                                                                       |
-| Console  |   wallet_account_transaction_history account_name asset_symbol limit start_block_num end_block_num |
-| RPC      |   {"jsonrpc":"2.0","id":11,"method":"wallet_account_transaction_history","params":["account_name","asset_symbol","limit","start_block_num","end_block_num"]}                   |
-# Example
-    >>> wallet_account_transaction_history zhj TV 2
-    TIMESTAMP|           FROM|                                                                    TO|                                                                      
-    AMOUNT|                  FEE|                 MEMO
-    2018-09-11T08:52:19  |total                                                                    |zhj                                                                      
-    |10.00000 TV              |0.00000 TV           |To: TVMmt18T...
-    2018-09-11T08:52:58  |total                                                                    |zhj                                                                      
-    |10.00000 TV              |0.00000 TV           |To: TVMmt18T...
 
 # wallet_get_transaction
 |  Client  |   Method invocation                                                                             |
