@@ -21,9 +21,9 @@
     OK
 
 # wallet_create
-|  Client  |   Method invocation                                                         |
-|--------  |   -------                                                                   |
-| Console  |   wallet_create wallet_name password                                                         |
+|  Client  |   Method invocation                                                                             |
+|--------  |   -------                                                                                       |
+| Console  |   wallet_create wallet_name password                                                            |
 | RPC      |   {"jsonrpc":"2.0","id":3,"method":"wallet_create","params":["wallet_name","password",""]}      |
 # Example
     >>> wallet_create  walletname 12345678
